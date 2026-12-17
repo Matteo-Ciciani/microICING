@@ -1,0 +1,15 @@
+name: microicing
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  # the two tools (blast_unique_hits.py, genome_coverage.py); tested with these versions
+  - python=3.12
+  - pandas=3.0.6
+  - numpy=2.5.4
+  # BLAST+ (blastn, makeblastdb)
+  - blast
+  # used by setup.sh to download and decompress the dataset
+  - curl
+  - bzip2
