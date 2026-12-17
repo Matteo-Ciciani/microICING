@@ -5,7 +5,7 @@ microICING is a dataset of 9,008,672 **insertion clusters (ICs)** identified thr
 
 The dataset provides the nucleotide sequence of every IC, its proteins and genes, and a large set of annotations: taxonomy, clustering, evidence for the insertion, several classifications, gene content and more. This repository also contains the tools to search a genome against the collection: they run BLAST, reduce the many overlapping hits to a non-overlapping set, merge plasmid matches that were split by a different origin of the circular sequence, and report how much of the genome is covered.
 
-**Contents:** [The dataset](#the-microicing-dataset) · [Finding the elements in a genome](#finding-microicing-elements-in-a-genome) ([setup](#setup), [wrapper](#searching-a-genome-search_genomepy)) · [The individual scripts](#the-individual-scripts) · [Notes](#notes-and-limitations) · [Tests](#tests)
+**Contents:** [Dataset](#the-microicing-dataset) · [Finding ICs in a genome](#finding-microicing-elements-in-a-genome) ([setup](#setup), [wrapper](#searching-a-genome-search_genomepy)) · [Individual scripts](#individual-scripts)
 
 ---
 
