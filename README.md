@@ -3,9 +3,9 @@
 microICING is a dataset of 9,008,672 **insertion clusters (ICs)** identified through large-scale comparative genomics of 1.35 million isolate genomes and metagenome-assembled genomes (MAGs), capturing a huge diversity of prokaryotic mobile genetic elements (MGEs). It includes sequence representatives, genomic context, functional annotations, and scripts to profile the ICs present in a genome.
 
 
-The dataset provides the nucleotide sequence of every IC, its proteins and genes, and a large set of annotations: taxonomy, clustering, evidence for the insertion, several classifications, gene content and more. This repository also contains the tools to search a genome against the collection: they run BLAST, reduce the many overlapping hits to a non-overlapping set, merge plasmid matches that were split by a different origin of the circular sequence, and report how much of the genome is covered.
+The dataset provides the nucleotide sequence of every IC, its proteins and genes, and a large set of annotations: taxonomy, clustering, evidence for the insertion, several classifications, gene content and more. This repository also contains the tools to search a genome against the collection: they run BLAST, reduce overlapping hits to a non-overlapping set, merge plasmid matches that were split by a different origin of the circular sequence, and report how much of the genome is covered.
 
-**Contents:** [Dataset](#the-microicing-dataset) · [Finding ICs in a genome](#finding-microicing-elements-in-a-genome) ([setup](#setup), [wrapper](#searching-a-genome-search_genomepy)) · [Individual scripts](#individual-scripts)
+**Contents:** [Dataset](#the-microicing-dataset) · [Finding ICs in a genome](#finding-ics-in-a-genome) ([setup](#setup), [wrapper](#searching-a-genome-search_genomepy)) · [Individual scripts](#individual-scripts)
 
 ---
 
@@ -103,7 +103,7 @@ Every IC has an id, the `IC-ID`. It is the common key of the files below: the he
 
 ---
 
-## Finding microICING elements in a genome
+## Finding ICs in a genome
 
 The scripts in this repository search a genome against the microICING sequences and summarise the matches.
 
@@ -116,7 +116,7 @@ The scripts in this repository search a genome against the microICING sequences 
 
 ### Setup
 
-Setup needs [conda](https://conda-forge.org/download/) (Miniforge or Miniconda) and about **40 GB** of free disk space (for the blast database). It has been tested on Linux. Run it once, giving the folder where the data and the BLAST database are to be stored:
+Setup needs [conda](https://conda-forge.org/download/) and about **40 GB** of free disk space for the blast database. It has been tested on Linux. Run it once, giving the folder where the data and the BLAST database are to be stored:
 
 ```bash
 bash setup.sh /path/to/microicing_data
